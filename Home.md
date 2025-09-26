@@ -6,10 +6,10 @@ Data:
 ) 
 * [Genome assempbly GRC38](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.26/)
 * [sra-tools](https://github.com/ncbi/sra-tools)
-* [samtools (tools for mapping files)](https://github.com/samtools/samtools)
 
 Programs:
 * [minimap2 (alignment/mapping)](https://github.com/lh3/minimap2)
 * [glimpse2 (imputations)](https://odelaneau.github.io/GLIMPSE/docs/tutorials/getting_started/)
+* [samtools (tools for mapping files)](https://github.com/samtools/samtools)
 
 Resources:
