@@ -10,6 +10,8 @@ Data:
 Programs:
 * [minimap2 (alignment/mapping)](https://github.com/lh3/minimap2)
 * [glimpse2 (imputations)](https://odelaneau.github.io/GLIMPSE/docs/tutorials/getting_started/)
-* [samtools (tools for mapping files)](https://github.com/samtools/samtools)
+* [samtools (indexing)](https://github.com/samtools/samtools)
+* [Clair3 (variant calling)](https://github.com/HKU-BAL/Clair3)
+* [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
 
 Resources:
