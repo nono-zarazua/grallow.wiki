@@ -1,0 +1,15 @@
+Welcome to the grallow wiki!
+
+
+Data:
+* [1000 Genomes Project reference panel](http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/
+) 
+* [Genome assempbly GRC38](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.26/)
+* [sra-tools](https://github.com/ncbi/sra-tools)
+* [samtools (tools for mapping files)](https://github.com/samtools/samtools)
+
+Programs:
+* [minimap2 (alignment/mapping)](https://github.com/lh3/minimap2)
+* [glimpse2 (imputations)](https://odelaneau.github.io/GLIMPSE/docs/tutorials/getting_started/)
+
+Resources:
