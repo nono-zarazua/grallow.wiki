@@ -6,6 +6,7 @@ Data:
 ) 
 * [Genome assembly GRC38](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.26/)
 * [sra-tools](https://github.com/ncbi/sra-tools)
+* [Homo Sapiens wgs PromethION sample](https://www.ncbi.nlm.nih.gov/sra/SRX20440458[accn])
 
 Programs:
 * [minimap2 (alignment/mapping)](https://github.com/lh3/minimap2)
