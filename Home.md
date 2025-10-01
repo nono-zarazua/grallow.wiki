@@ -14,5 +14,11 @@ Programs:
 * [samtools (indexing)](https://github.com/samtools/samtools)
 * [Clair3 (variant calling)](https://github.com/HKU-BAL/Clair3)
 * [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
+* [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
 
 Resources:
+* [Low-coverage WGS Improves Precision and Speed of Genomics-assisted Crop Improvement | Josh Clevenger](https://www.youtube.com/watch?v=FkeJv7tStgk)
+* [Connecting Plant Trait Genotypes to Phenotypes using WGS Skim-Seq](https://www.twistbioscience.com/resources/webinar/connecting-plant-trait-genotypes-phenotypes-using-wgs-skim-seq)
+* [Rapid and accurate genotype imputation from low coverage short read, long read, and cell free DNA sequence](https://www.biorxiv.org/content/10.1101/2024.07.18.604149v3)
+* [KhufuEnv, an auxiliary toolkit for building computational pipelines for plant and animal breeding](file:///home/nono/Downloads/KHUFU%20PAPER-2.pdf)
+* [ONT Imputation Commercial Applications](file:///home/nono/Downloads/Biosystems.Sep26_imputation-1.pdf)
