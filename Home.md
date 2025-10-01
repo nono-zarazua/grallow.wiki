@@ -1,5 +1,6 @@
 Welcome to the grallow wiki!
 
+Grallow is a project intending to build a solid pipeline on variant calling of ONT sequence reads with imputation of low coverage reads. This wiki is meant to share relevant information and resources on the project.
 
 Data:
 * [1000 Genomes Project reference panel](http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/
@@ -20,7 +21,5 @@ Resources:
 * [Low-coverage WGS Improves Precision and Speed of Genomics-assisted Crop Improvement | Josh Clevenger](https://www.youtube.com/watch?v=FkeJv7tStgk)
 * [Connecting Plant Trait Genotypes to Phenotypes using WGS Skim-Seq](https://www.twistbioscience.com/resources/webinar/connecting-plant-trait-genotypes-phenotypes-using-wgs-skim-seq)
 * [Rapid and accurate genotype imputation from low coverage short read, long read, and cell free DNA sequence](https://www.biorxiv.org/content/10.1101/2024.07.18.604149v3)
-* [KhufuEnv, an auxiliary toolkit for building computational pipelines for plant and animal breeding](https:
-[Biosystems.Sep26_imputation-1.pdf](https://github.com/user-attachments/files/22644819/Biosystems.Sep26_imputation-1.pdf)
-//www.biorxiv.org/content/10.1101/2025.03.28.645917v1)
+* [KhufuEnv, an auxiliary toolkit for building computational pipelines for plant and animal breeding](https://www.biorxiv.org/content/10.1101/2025.03.28.645917v1)
 * [ONT Imputation Commercial Applications](file:///home/nono/Downloads/Biosystems.Sep26_imputation-1.pdf)
