@@ -9,13 +9,14 @@ Data:
 * [sra-tools](https://github.com/ncbi/sra-tools)
 * [Homo Sapiens wgs PromethION sample](https://www.ncbi.nlm.nih.gov/sra/SRX20440458[accn])
 
-Programs:
+Tools:
 * [minimap2 (alignment/mapping)](https://github.com/lh3/minimap2)
 * [glimpse2 (imputations)](https://odelaneau.github.io/GLIMPSE/docs/tutorials/getting_started/)
 * [samtools (indexing)](https://github.com/samtools/samtools)
 * [Clair3 (variant calling)](https://github.com/HKU-BAL/Clair3)
 * [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
 * [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
+* [snakemake workflows for lc-WGS imputations] (https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows_by_topic.html)
 
 Resources:
 QTL-seq
