@@ -18,9 +18,13 @@ Programs:
 * [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
 
 Resources:
+QTL-seq
 * [Low-coverage WGS Improves Precision and Speed of Genomics-assisted Crop Improvement | Josh Clevenger](https://www.youtube.com/watch?v=FkeJv7tStgk)
+* [KhufuEnv, an auxiliary toolkit for building computational pipelines for plant and animal breeding](https://www.biorxiv.org/content/10.1101/2025.03.28.645917v1)
 * [Connecting Plant Trait Genotypes to Phenotypes using WGS Skim-Seq](https://www.twistbioscience.com/resources/webinar/connecting-plant-trait-genotypes-phenotypes-using-wgs-skim-seq)
 [Biosystems.Sep26_imputation-1.pdf](https://github.com/user-attachments/files/22644904/Biosystems.Sep26_imputation-1.pdf)
 
+WGS
 * [Rapid and accurate genotype imputation from low coverage short read, long read, and cell free DNA sequence](https://www.biorxiv.org/content/10.1101/2024.07.18.604149v3)
-* [KhufuEnv, an auxiliary toolkit for building computational pipelines for plant and animal breeding](https://www.biorxiv.org/content/10.1101/2025.03.28.645917v1)
+
+* [Imputation strategies for genomic prediction using nanopore sequencing](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-023-01782-0)
