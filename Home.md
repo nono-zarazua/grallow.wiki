@@ -16,7 +16,7 @@ Tools:
 * [Clair3 (variant calling)](https://github.com/HKU-BAL/Clair3)
 * [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
 * [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
-* [snakemake workflows for lc-WGS imputations] (https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows_by_topic.html)
+* [snakemake workflows for lc-WGS imputations](https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows_by_topic.html)
 
 Resources:
 QTL-seq
