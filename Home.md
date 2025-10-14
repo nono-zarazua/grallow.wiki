@@ -17,6 +17,7 @@ Tools:
 * [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
 * [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
 * [snakemake workflow for lc-WGS imputations](https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/Zilong-Li/lcWGS-imputation-workflow.html)
+* Sentieon LongRead for ONT ready2run workflow
 
 Resources:
 QTL-seq
@@ -24,6 +25,8 @@ QTL-seq
 * [KhufuEnv, an auxiliary toolkit for building computational pipelines for plant and animal breeding](https://www.biorxiv.org/content/10.1101/2025.03.28.645917v1)
 * [Connecting Plant Trait Genotypes to Phenotypes using WGS Skim-Seq](https://www.twistbioscience.com/resources/webinar/connecting-plant-trait-genotypes-phenotypes-using-wgs-skim-seq)
 [Biosystems.Sep26_imputation-1.pdf](https://github.com/user-attachments/files/22644904/Biosystems.Sep26_imputation-1.pdf)
+* [Guidance for Bioinformatics Workflow Development Using DevOps on AWS](https://aws.amazon.com/solutions/guidance/bioinformatics-workflow-development-using-devops-on-aws/?did=sl_card&trk=sl_card)
+* [Hummingbird – a tool for effective prediction of performance and costs of genomics workloads on AWS](https://aws.amazon.com/blogs/industries/hummingbird-a-tool-for-effective-prediction-of-performance-and-costs-of-genomics-workloads-on-aws/)
 
 WGS
 * [Rapid and accurate genotype imputation from low coverage short read, long read, and cell free DNA sequence](https://www.biorxiv.org/content/10.1101/2024.07.18.604149v3)
