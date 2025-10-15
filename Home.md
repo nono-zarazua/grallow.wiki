@@ -8,6 +8,7 @@ Data:
 * [Genome assembly GRCh38](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/)
 * [sra-tools](https://github.com/ncbi/sra-tools)
 * [Homo Sapiens wgs PromethION sample](https://www.ncbi.nlm.nih.gov/sra/SRX20440458[accn])
+* [Sentieon models](https://github.com/Sentieon/sentieon-models)
 
 Tools:
 * [minimap2 (alignment/mapping)](https://github.com/lh3/minimap2)
@@ -17,7 +18,7 @@ Tools:
 * [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
 * [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
 * [snakemake workflow for lc-WGS imputations](https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/Zilong-Li/lcWGS-imputation-workflow.html)
-* Sentieon LongRead for ONT ready2run workflow
+* (Sentieon LongRead for ONT ready2run workflow](https://us-east-1.console.aws.amazon.com/omics/home?region=us-east-1#/ready2run/8422905)
 
 Resources:
 QTL-seq
