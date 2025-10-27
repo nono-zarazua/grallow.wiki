@@ -17,6 +17,9 @@ Tools:
 * [Clair3 (variant calling)](https://github.com/HKU-BAL/Clair3)
 * [bcftools (manipulate .vcf/.bcf files)](https://github.com/samtools/bcftools)
 * [quilt2 (imputation for longer reads)](https://github.com/rwdavies/QUILT)
+
+Workflows:
+* [EPI2ME ONT Nextflows workflows](https://epi2me.nanoporetech.com/wfindex/)
 * [snakemake workflow for lc-WGS imputations](https://snakemake.github.io/snakemake-workflow-catalog/docs/workflows/Zilong-Li/lcWGS-imputation-workflow.html)
 * [Sentieon LongRead for ONT ready2run workflow](https://us-east-1.console.aws.amazon.com/omics/home?region=us-east-1#/ready2run/8422905)
 
