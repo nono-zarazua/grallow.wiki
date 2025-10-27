@@ -32,6 +32,9 @@ QTL-seq
 * [Guidance for Bioinformatics Workflow Development Using DevOps on AWS](https://aws.amazon.com/solutions/guidance/bioinformatics-workflow-development-using-devops-on-aws/?did=sl_card&trk=sl_card)
 * [Hummingbird – a tool for effective prediction of performance and costs of genomics workloads on AWS](https://aws.amazon.com/blogs/industries/hummingbird-a-tool-for-effective-prediction-of-performance-and-costs-of-genomics-workloads-on-aws/)
 
+Mexican databases
+* [Mexican Biobank](https://www.nature.com/articles/s41586-023-06560-0?fromPaywallRec=false)
+
 WGS
 * [Rapid and accurate genotype imputation from low coverage short read, long read, and cell free DNA sequence](https://www.biorxiv.org/content/10.1101/2024.07.18.604149v3)
 
